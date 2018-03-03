@@ -1,4 +1,4 @@
-# Welcome to the fundamentals wiki!
+# Welcome to the Infosec Fundamentals Revisited wiki!
 
 ## Sockets - the building blocks of the internet
 
