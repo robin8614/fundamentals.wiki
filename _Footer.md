@@ -1,1 +1,1 @@
-Things I wish I learned from the beginning . . .
+Learn the fundamentals - "There are always consequences to shortcuts even if they are not visibly apparent." 
